@@ -1,0 +1,17 @@
+# Archivos locales y temporales
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
+
+# Credenciales y configuración privada
+.env
+.env.*
+!.env.example
+
+# Dependencias y entornos locales
+node_modules/
+.venv/
+venv/
