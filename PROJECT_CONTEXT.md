@@ -1,5 +1,9 @@
 # Contexto del proyecto: Plataforma ciudadana de Chimaltenango
 
+## Silueta municipal en la cabecera y favicon
+
+Por solicitud del usuario se agregó el contorno del municipio de Chimaltenango a la marca textual y al ícono de pestaña. Fuente consultada el 8 de diciembre de 2026: CONRED, capa `limites_municipales_guatemala_340`, https://sig.conred.gob.gt/server/rest/services/Hosted/Limites_municipales_340/FeatureServer/0 . Se seleccionó la entidad con nombre y departamento «Chimaltenango», excluyendo Santiago Chimaltenango. Los SVG locales de `assets/icons/` conservan los vértices, norte arriba y proporción ajustada por latitud; son recursos de identidad, no una certificación de límites ni un mapa de navegación. No requieren consultar un servicio al abrir la página. El favicon usa fondo crema y silueta oscura para legibilidad.
+
 ## Repositorio de código
 
 Repositorio solicitado por el usuario: https://github.com/Josue-H/valelapena . El sitio es estático y su entrada es `index.html`. README.md explica estructura, apertura y servicios externos; .gitignore excluye archivos temporales, entornos y credenciales locales. Subir el código no equivale a habilitar alojamiento público.

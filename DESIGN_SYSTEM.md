@@ -1,5 +1,9 @@
 # Sistema visual propio: Chimaltenango
 
+## Símbolo territorial
+
+La cabecera acompaña el nombre con la silueta municipal derivada de la capa cartográfica de CONRED, sin sustituir el texto. Usar `assets/icons/chimaltenango.svg`; el favicon utiliza `assets/icons/favicon.svg` con fondo crema. Conservar orientación y proporciones geográficas, sin inventar un contorno decorativo. La imagen de cabecera es decorativa para lectores de pantalla porque el enlace ya identifica el municipio.
+
 ## Nombres de lugares y recorrido hacia la participación
 
 Los rótulos fotográficos identifican el lugar: Municipalidad, Cuartel de la PNC e Iglesia. Evitar sustituir estos nombres por materiales o detalles arquitectónicos ambiguos. La encuesta aparece tras las preocupaciones locales, antes del archivo fotográfico y los datos; la portada ofrece acceso directo. Mantener una sola instancia del formulario y el orden de lectura del HTML, sin reordenarlo únicamente mediante CSS.
