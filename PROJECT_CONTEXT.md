@@ -75,7 +75,7 @@ Frases aprobadas como hilo del proyecto: **Chimaltenango vale la pena. Trabajar 
 
 ### Implementación actual
 
-- Portada oscura con nombre del municipio, titular «VALE LA PENA» en papel/celeste y composición de tres fotografías originales: fuente principal, arcos de la municipalidad e iglesia superpuestas.
+- Portada oscura con el nombre del municipio y el titular en dos líneas, «VALE» en papel y «LA PENA» en celeste `#0BB9DF`. El collage reúne tres fotografías originales de la fuente, los arcos de la municipalidad y la iglesia.
 - Recorrido del parque con tres artículos fotográficos, texto descriptivo de lo visible y acceso al visor.
 - Capítulo Alameda con fotografía sin recortar su marca de autor. La memoria de Los Aposentos se plantea como trabajo pendiente de documentación, sin inventar su historia.
 - Transición al tráfico y crecimiento desordenado como preocupaciones del proyecto, acompañada por preguntas y una fotografía de calle. No se afirma que la imagen mida condiciones actuales.
@@ -164,7 +164,7 @@ La implementación combina HTML, un bloque CSS inline y dos bloques de JavaScrip
 
 La implementación actual ya expresa “Contemporáneo con raíces culturales” mediante:
 
-- Fondo papel cálido `#f5f0e7`, tinta azul-gris oscura `#242b30`, líneas beige, celeste `#71c6df`/`#2d9dbb`, terracota `#b9684a` y verde pino `#3c6557`.
+- Fondo papel cálido `#f5f0e7`, tinta azul-gris oscura `#242b30`, líneas beige, celeste `#0BB9DF`, celeste profundo `#2d9dbb`, terracota `#b9684a` y verde pino `#3c6557`.
 - Fraunces para titulares expresivos y DM Sans para lectura, navegación y controles.
 - Hero en dos columnas con titular grande, coordenadas y collage fotográfico superpuesto.
 - Secciones editoriales con reglas, columnas asimétricas, numeración y fondos alternos.

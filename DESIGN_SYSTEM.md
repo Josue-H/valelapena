@@ -38,7 +38,7 @@ Estado: recorrido local «Chimaltenango vale la pena» con prueba tipográfica d
 
 Se incorporó [NEW_DESIGN.md](./NEW_DESIGN.md), referencia Hungry Tiger, sin modificarla ni trasladar su paleta, marca o recursos. La implementación adapta sus tarjetas fotográficas con inset de 14px y radio de 6px únicamente a las tres paradas del parque. Fondos papel cálido, celeste grisáceo y arcilla clara, sin sombras de tarjeta. Alturas y desplazamientos distintos, rotaciones moderadas; móvil sin inclinación. Se mantiene la apertura de las imágenes completas y el foco visible.
 
-El usuario también pidió letras en movimiento. El archivo no especifica una coreografía tipográfica exacta, por lo que se implementó una interpretación propia: entrada escalonada de las once letras/signos de «VALE LA PENA.», con desplazamiento vertical y giro pequeño que se resuelven en menos de un segundo. Se ejecuta al entrar el título en pantalla y no queda en bucle. El nombre accesible del h1 permanece completo. Con reducción de movimiento inicial, el texto no se divide; al activarla durante la sesión, se cancela la animación.
+La portada tiene una entrada escalonada de las diez letras del titular, con desplazamiento vertical y un giro pequeño que se resuelven en menos de un segundo. La animación se ejecuta una vez al entrar el título en pantalla. El nombre accesible del h1 permanece completo. Si la reducción de movimiento está activa al cargar la página, el texto permanece estático. Si se activa durante la sesión, se cancela la animación.
 
 Implementación: [scripts/editorial-motion.js](./scripts/editorial-motion.js) y [styles/editorial.css](./styles/editorial.css). Sin librerías nuevas. Archivo Black y DM Sans siguen vigentes. Esta adaptación no reintroduce microrrótulos decorativos ni subrayados de títulos.
 
@@ -47,7 +47,7 @@ Implementación: [scripts/editorial-motion.js](./scripts/editorial-motion.js) y 
 El usuario aclaró que su objeción es al lenguaje gráfico, no necesariamente al recorrido: señaló específicamente Fraunces con cursiva terracota en «Primero, el parque» y el rótulo «SU GENTE · SU TIERRA · SU FUTURO».
 
 - Archivo Black (peso nativo 400) para títulos de cartel; DM Sans para párrafos, explicación y controles. Se retiró Fraunces de la dependencia de fuentes y del token base.
-- Los encabezados no usan cursivas ni una segunda línea terracota. El color celeste de «PENA» se conserva como parte de la identidad aprobada.
+- El titular principal presenta «VALE» en papel y «LA PENA» en celeste `#0BB9DF`, en dos líneas.
 - Se retiraron el lema ornamental de portada, la anotación vertical y los rótulos redundantes del parque y Alameda. Los metadatos necesarios usan texto normal, no mayúsculas espaciadas.
 - Se eliminaron los marcos lineales del índice fotográfico y los divisores decorativos de encabezados. Se conservan divisores útiles en tablas, listas consultables y campos.
 - Se conserva el contenido, el recorrido, las imágenes y los comportamientos. Esta es una prueba de lenguaje gráfico, no una nueva estructura narrativa.
@@ -123,7 +123,7 @@ Este documento adapta ideas compositivas de [DESIGN.md](./DESIGN.md) sin copiar 
   --ink: #242b30;
   --muted: #5b676a;
   --line: #cfc8bb;
-  --sky: #71c6df;
+  --sky: #0BB9DF;
   --sky-deep: #2d9dbb;
   --soil: #b9684a;
   --pine: #3c6557;

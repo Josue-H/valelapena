@@ -124,10 +124,6 @@ body {
   content: none;
 }
 
-.title-period {
-  color: var(--sky);
-}
-
 .hero-deck {
   grid-column: 1;
   grid-row: 3;
