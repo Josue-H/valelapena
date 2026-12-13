@@ -6,7 +6,7 @@ Sitio de información y participación ciudadana dedicado al municipio de Chimal
 
 Abrir `index.html` en un navegador. Es un sitio estático de HTML, CSS y JavaScript: no requiere instalación de paquetes, compilación ni backend.
 
-Para alojarlo, servir la raíz del repositorio conservando las carpetas y los nombres de archivo, incluidas las mayúsculas de `assets/photos/APOSENTOS.jpg`.
+Para preparar el sitio para Cloudflare Workers Static Assets, consulta [DEPLOYMENT.md](./DEPLOYMENT.md). La compilación copia los archivos públicos a `dist/` y conserva los nombres exactos de los recursos.
 
 ## Archivos
 
