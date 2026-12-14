@@ -1,5 +1,13 @@
 # Contexto del proyecto: Plataforma ciudadana de Chimaltenango
 
+La portada cuenta el recorrido desde la fuente del parque hasta la Alameda en primera persona. Sus enlaces llevan al parque, la Alameda, Los Aposentos y la encuesta. El relato local introduce la conversación sobre tráfico y crecimiento del municipio.
+
+El recorrido alterna anchos y alturas de las fotografías. La Alameda enlaza visualmente los fondos de papel y celeste, y cada foto del parque tiene una entrada breve con soporte para reducción de movimiento.
+
+La jerarquía tipográfica usa Archivo Black para el cartel y los nombres de las paradas. DM Sans diferencia las entradas del recorrido, el nombre del municipio en portada y el titular sobre tráfico y crecimiento.
+
+Temas presenta un índice compacto y una columna amplia para la pregunta, la explicación y la fuente. Participación agrupa el aviso de privacidad y el enlace alternativo encima del formulario. El pie recupera el cartel «VALE / LA PENA» en dos líneas antes de la descripción y las fuentes del sitio.
+
 ## Preparación para Cloudflare Workers
 
 El Worker `vale-la-pena` se configuró para servir `dist/` mediante Workers Static Assets. Una compilación local copia los archivos públicos sin transformación. El dominio previsto es `valelapena.gt`. El formulario y el mapa se cargan en iframes de Google, y el sitio no requiere un backend ni almacena respuestas. Los campos de Workers Builds, las verificaciones locales y los pasos para una futura publicación se documentan en [DEPLOYMENT.md](./DEPLOYMENT.md).

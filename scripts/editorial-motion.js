@@ -30,11 +30,14 @@
   });
 
   const observer = new IntersectionObserver(entries => {
-    if (!entries.some(entry => entry.isIntersecting)) return;
-    title.classList.add('letters-enter');
-    observer.disconnect();
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add(entry.target === title ? 'letters-enter' : 'photo-enter');
+      observer.unobserve(entry.target);
+    }
   }, { threshold: 0.2 });
   observer.observe(title);
+  document.querySelectorAll('.park-index .route-photo').forEach(photo => observer.observe(photo));
 
   reducedMotion.addEventListener('change', event => {
     if (!event.matches) return;

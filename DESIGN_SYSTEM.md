@@ -181,3 +181,10 @@ Este documento adapta ideas compositivas de [DESIGN.md](./DESIGN.md) sin copiar 
 3. Ajuste del hero, collage y capítulos editoriales.
 4. Revisión de datos, fuentes y mapa.
 5. Separación progresiva de scripts y pruebas responsive/accesibles.
+## Ritmo del recorrido
+
+Temas usa una lista compacta frente a una columna de lectura amplia con la pregunta y su fuente. Participación contrapone el titular sobre celeste con el formulario y su aviso sobre papel. El cierre presenta «Trabajar por Chimaltenango» en DM Sans y el cartel «VALE / LA PENA» en Archivo Black, con la segunda línea en celeste.
+
+Archivo Black da peso al cartel «VALE / LA PENA» y a los nombres del parque y la Alameda. DM Sans marca el nombre de Chimaltenango sobre el cartel, las entradas «Primero» y «Después» y el titular sobre tráfico y crecimiento.
+
+Las cuatro paradas del parque tienen anchos y alturas de arranque distintos en escritorio. En móvil se alterna un margen lateral en una sola columna. La fotografía de la Alameda cruza visualmente el cambio de papel a celeste en escritorio. Las fotos del parque se desplazan 10 px al entrar en pantalla, una sola vez, y permanecen estáticas con reducción de movimiento.
